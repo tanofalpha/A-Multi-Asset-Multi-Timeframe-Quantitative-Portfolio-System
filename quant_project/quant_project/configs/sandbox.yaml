@@ -1,0 +1,25 @@
+brokers:
+  binance:
+    type: binance
+    api_key: "YOUR_TESTNET_KEY"
+    api_secret: "YOUR_TESTNET_SECRET"
+
+  ibkr:
+    type: ibkr
+    client_id: 123
+    account: "DU1234567"
+
+  zerodha:
+    type: zerodha
+    api_key: "YOUR_SANDBOX_KEY"
+    api_secret: "YOUR_SANDBOX_SECRET"
+
+symbols:
+  - BTCUSDT
+  - AAPL
+  - RELIANCE.NS
+
+timeframes:
+  - 1m
+  - 1h
+  - 1d
